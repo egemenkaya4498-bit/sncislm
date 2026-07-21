@@ -28,7 +28,7 @@ async function getDb() {
         console.error("Firebase okuma hatası:", error.message);
     }
     return {
-        announcementDate: "2026-07-22T13:00:00",
+        announcementDate: "2026-07-26T13:00:00",
         results: []
     };
 }
